@@ -1,0 +1,16 @@
+{
+  "name": "week-1",
+  "version": "1.0.0",
+  "description": "This project converts the Week 1 static frontend into a full-stack application by integrating a Node.js/Express backend.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "strip-comments": "^2.0.1"
+  }
+}
